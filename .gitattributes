@@ -5,3 +5,10 @@
 *.jpeg binary
 *.png binary
 *.mp4 binary
+# CAD and office files: keep bytes exactly as authored
+*.ipt binary
+*.iam binary
+*.dxf binary
+*.doc binary
+*.docx binary
+*.pptx binary

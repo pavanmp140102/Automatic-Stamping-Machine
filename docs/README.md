@@ -16,6 +16,13 @@ This folder is the project's design record. It follows the engineering design pr
 | 7 | [Sprint 2 — Building Phase](07-sprint-2-building-phase.md) | Stamping unit build + demo |
 | 8 | [Complete Model](08-complete-model.md) | Final integrated machine + demo |
 
+**Original deliverables** (in [`reports/`](reports/)):
+- [`project-report-group10.docx`](reports/project-report-group10.docx): the written project report
+- [`final-presentation-2021-05.pptx`](reports/final-presentation-2021-05.pptx): final presentation (sprints 1–2, complete model)
+- [`early-presentation-2021-02.pptx`](reports/early-presentation-2021-02.pptx): early concept presentation
+
+CAD models are in [`../hardware/`](../hardware/README.md).
+
 ## Layout
 
 ```
@@ -23,7 +30,8 @@ docs/
 ├── README.md     this index
 ├── NN-*.md       one file per design-process stage
 ├── images/       diagrams, CAD renders, concept sketches, build photos
-└── media/        demo videos (local copies of the GitHub-hosted videos)
+├── media/        demo videos (local copies of the GitHub-hosted videos)
+└── reports/      original report and presentations
 ```
 
 ## Editing guidelines

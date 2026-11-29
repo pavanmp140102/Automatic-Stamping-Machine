@@ -20,7 +20,7 @@
 </p>
 <br>
 
-### Link for all the 3d models: https://drive.google.com/file/d/1_MhMV1jbmhs71C_iJ50FzfXf3zI6VNja/view?usp=drivesdk
+### All 3D models (Autodesk Inventor) are in [`hardware/cad/`](../hardware/cad/). The original Google Drive link is no longer available.
 <br>
 
 # Circuit diagrams

@@ -17,14 +17,23 @@ The full design documentation lives in [`docs/`](docs/README.md). It follows the
 .
 ├── docs/                      design documentation (formerly the GitHub wiki)
 │   ├── images/                diagrams, CAD renders, sketches, photos
-│   └── media/                 demo videos
+│   ├── media/                 demo videos
+│   └── reports/               original project report and presentations (2021)
+├── hardware/                  mechanical design (Autodesk Inventor)
+│   ├── cad/                   parts (.ipt) and assemblies (.iam)
+│   ├── laser-cut/             DXF profiles for the acrylic parts
+│   └── drawings/              2D assembly drawing
 ├── firmware/
-│   └── project_code/
-│       └── project_code.ino   Arduino Mega 2560 sketch (conveyor + stamping control)
+│   ├── project_code/
+│   │   └── project_code.ino   Arduino Mega 2560 sketch (conveyor + stamping control)
+│   └── early-drafts/          earlier conveyor/stamping code drafts
 ├── CODE_OF_CONDUCT.md
 ├── LICENSE
 └── README.md
 ```
+
+## Hardware
+The Inventor CAD models, laser-cut DXFs and drawings are in [`hardware/`](hardware/README.md).
 
 ## Firmware
 Open `firmware/project_code/project_code.ino` in the Arduino IDE, select **Arduino Mega 2560**, and upload. Pin usage:
