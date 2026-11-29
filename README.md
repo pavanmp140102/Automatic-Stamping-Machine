@@ -10,7 +10,31 @@ The goal of this project is to develop an Automatic Stamping Machine for ABC Pac
 The Automatic Stamping Machine aims to overcome the challenges associated with the current manual process. By automating stamping/printing tasks, the machine increases efficiency, reduces effort, and improves accuracy.
 
 ## Documentation
-For detailed documentation of the design and development of the Automatic Stamping Machine, please refer to the `Wiki page` of this GitHub repository. The wiki contains comprehensive information on the machine's specifications, components, software, and other relevant details.
+The full design documentation lives in [`docs/`](docs/README.md). It follows the engineering design process from the need statement, problem definition and concept selection, through CAD, circuits and the bill of materials, to the sprint builds and the final model.
+
+## Repository Layout
+```
+.
+├── docs/                      design documentation (formerly the GitHub wiki)
+│   ├── images/                diagrams, CAD renders, sketches, photos
+│   └── media/                 demo videos
+├── firmware/
+│   └── project_code/
+│       └── project_code.ino   Arduino Mega 2560 sketch (conveyor + stamping control)
+├── CODE_OF_CONDUCT.md
+├── LICENSE
+└── README.md
+```
+
+## Firmware
+Open `firmware/project_code/project_code.ino` in the Arduino IDE, select **Arduino Mega 2560**, and upload. Pin usage:
+
+| Pin | Direction | Function |
+|-----|-----------|----------|
+| 2, 3 | Input | IR sensors (packet detection) |
+| 11, 12 | Output | Relay / motor driver: conveyor DC motor (100 rpm) |
+| 8, 9 | Output | Relay / motor driver: stamping DC motor (10 rpm) |
+
 ## Contributing
 Thank you for your interest in contributing to the Automatic Stamping Machine project! We welcome contributions from the community to help enhance and improve this project. To ensure a smooth and collaborative experience, please follow these guidelines:
 
@@ -31,9 +55,9 @@ If you encounter any bugs or have suggestions for new features, please follow th
 For general discussions, questions, or feedback related to the project, you can mail me or other team members. Our work emails are provided in our profiles.
 
 ### Code of Conduct
-This project adheres to a `Project Code of Conduct.txt`. By participating, you are expected to uphold this code and contribute to creating a positive and inclusive environment for all.
+This project adheres to the [Code of Conduct](CODE_OF_CONDUCT.md). By participating, you are expected to uphold this code and contribute to creating a positive and inclusive environment for all.
 ### License
-This project is licensed under the MIT License. Please see the `LICENSE` file for more details.
+This project is licensed under the MIT License. Please see the [LICENSE](LICENSE) file for more details.
 ## Acknowledgements
 We would like to express our sincere gratitude to Ms Radhika. Amashi for their guidance and support throughout the development of this project. Their expertise and insights have been invaluable in shaping the direction of the Automatic Stamping Machine.
 

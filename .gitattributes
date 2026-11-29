@@ -1,0 +1,7 @@
+* text=auto
+*.ino text
+*.md text
+*.jpg binary
+*.jpeg binary
+*.png binary
+*.mp4 binary
