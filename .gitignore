@@ -1,0 +1,18 @@
+# Arduino / PlatformIO build output
+build/
+.pio/
+*.hex
+*.elf
+*.bin
+
+# CAD lock / backup files
+*.lck
+*.bak
+~$*
+
+# Editor / OS
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
