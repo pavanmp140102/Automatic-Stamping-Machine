@@ -5,6 +5,7 @@ Mechanical design files for the Automatic Stamping Machine, made in **Autodesk I
 ```
 hardware/
 ├── cad/          Inventor parts (.ipt) and assemblies (.iam): 44 files
+├── remodel/      STEP remodels of the two missing parts, plus the script that generates them
 ├── laser-cut/    DXF profiles and Inventor parts for the laser-cut acrylic pieces
 └── drawings/     2D drawing of the final stamping assembly (DXF)
 ```
@@ -27,10 +28,7 @@ What each assembly contains (from the part references stored inside it):
 
 ### Missing parts
 
-These two parts are referenced by assemblies but were not in the archived `3d Models.zip`, and no copy has been found. Inventor will report them as unresolved:
-
-- `circle final partttttttt.ipt`, used by `Final Stamping Assembly.iam` and `assembly prakash part.iam`. `circle part  final.ipt` is probably an earlier version of the same disc.
-- `nylon rod.ipt`, used by `assembly prakash part.iam` (8 mm nylon rod; see the BOM).
+Two parts referenced by the assemblies were never archived: `circle final partttttttt.ipt` (the crank disc) and `nylon rod.ipt`. Inventor will report them as unresolved until they are restored. Remodels are in [`remodel/`](remodel/README.md) as STEP files, with instructions for saving them back as `.ipt` files in Inventor.
 
 `Standard (in).iam` is Inventor's built-in template, not a project file.
 
@@ -38,7 +36,7 @@ Renders of these models are in [`docs/images/`](../docs/images/) (`3d-*.png`), a
 
 ## Laser-cut parts
 
-The DXF files in `laser-cut/` are the 2D profiles that the acrylic links and discs were cut from (5 mm acrylic sheet; see the bill of materials in the docs). Names like `10cm link`, `mid link` and `back link` refer to the stamping-linkage members, and `circle`/`discs` are the 7 cm discs.
+The DXF files in `laser-cut/` are the 2D profiles that the acrylic links and discs were cut from (5 mm acrylic sheet; see the bill of materials in the docs). Names like `10cm link`, `mid link` and `back link` refer to the stamping-linkage members, `circle.dxf` is the Ø100 mm crank disc (Ø6 mm crank-pin hole 40 mm off-centre), and `discs.dxf` is a Ø50 mm disc with a Ø7 mm centre hole.
 
 ## Wanted
 

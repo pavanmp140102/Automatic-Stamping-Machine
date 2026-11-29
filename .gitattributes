@@ -12,3 +12,4 @@
 *.doc binary
 *.docx binary
 *.pptx binary
+*.step text
