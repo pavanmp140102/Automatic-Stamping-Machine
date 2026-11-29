@@ -60,7 +60,7 @@ if(digitalRead(2)==0)
     if(digitalRead(3) == 1)
     {
   digitalWrite(12,LOW);
-  digitalWrite(13,LOW);
+  digitalWrite(11,LOW);
   }
 }
 

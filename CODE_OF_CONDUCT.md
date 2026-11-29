@@ -25,7 +25,7 @@ Unacceptable behavior includes, but is not limited to:
 
 ## Reporting and Enforcement
 
-If you witness or experience any behavior that violates this code of conduct, please promptly report it by contacting [project contact person or email]. All reports will be kept confidential, and appropriate measures will be taken to address the issue. Project maintainers reserve the right to enforce this code of conduct by taking appropriate actions, including warnings, temporary or permanent bans, and reporting to relevant authorities if necessary.
+If you witness or experience any behavior that violates this code of conduct, please promptly report it to the project maintainer, [pavanmp140102](https://github.com/pavanmp140102), using the contact details on their GitHub profile. All reports will be kept confidential, and appropriate measures will be taken to address the issue. Project maintainers reserve the right to enforce this code of conduct by taking appropriate actions, including warnings, temporary or permanent bans, and reporting to relevant authorities if necessary.
 
 ## Scope
 
